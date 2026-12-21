@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v2.5",
+  "tag": "v2.6",
   "tv": {
-    "versionCode": 9,
-    "versionName": "2.5",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.5/PrismPlayer-2.5.apk",
-    "sha256": "811a03180f8097003d1ea3b4e99a93e9691a490a365e3b02f5106ed1a6c6df66",
-    "size": 49938891,
-    "notes": "Prism 2.5: HDMI 1-3, AV and antenna tiles now switch the TV to that input (through the TV's own Source list, pressed automatically by the Prism Phone Remote service). The phone remote's web page shows a button for each input. Typing from the phone works in YouTube's search."
+    "versionCode": 10,
+    "versionName": "2.6",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.6/PrismPlayer-2.6.apk",
+    "sha256": "4241656abce83e8904f03362607e4efe20a931f1e2fc52a88f3c263bb2470bbc",
+    "size": 49938959,
+    "notes": "Prism 2.6: input tiles find every input in the TV's Source list, even ones scrolled out of view (like ATV / antenna). Remote help presses on-screen buttons more reliably."
   },
   "tv4": {
-    "versionCode": 9,
-    "versionName": "2.5-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.5/PrismPlayer-2.5-Android4.4.apk",
-    "sha256": "f750dad99e343f5f7a611bb16a3b9bc2b3437550d14561aeb058607feb83ea4e",
-    "size": 23291486,
-    "notes": "Prism 2.5: HDMI 1-3, AV and antenna tiles now switch the TV to that input (through the TV's own Source list, pressed automatically by the Prism Phone Remote service). The phone remote's web page shows a button for each input. Typing from the phone works in YouTube's search."
+    "versionCode": 10,
+    "versionName": "2.6-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.6/PrismPlayer-2.6-Android4.4.apk",
+    "sha256": "cc89bb7a458f576ccf9c0ecb8064f8ff351d58c5f73f18c2c430ac7bd2b35f62",
+    "size": 23291670,
+    "notes": "Prism 2.6: input tiles find every input in the TV's Source list, even ones scrolled out of view (like ATV / antenna). Remote help presses on-screen buttons more reliably."
   },
   "phone": {
     "versionCode": 3,
     "versionName": "2.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.5/PrismRemote-2.2.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.6/PrismRemote-2.2.apk",
     "sha256": "32001346b1f8017407e6c0901dd4514e3e7d3d10e3450133f5927670a4ab5190",
     "size": 1347700,
-    "notes": "Prism 2.5: HDMI 1-3, AV and antenna tiles now switch the TV to that input (through the TV's own Source list, pressed automatically by the Prism Phone Remote service). The phone remote's web page shows a button for each input. Typing from the phone works in YouTube's search."
+    "notes": "Prism 2.6: input tiles find every input in the TV's Source list, even ones scrolled out of view (like ATV / antenna). Remote help presses on-screen buttons more reliably."
   }
 }
