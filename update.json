@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v2.2",
+  "tag": "v2.3",
   "tv": {
-    "versionCode": 6,
-    "versionName": "2.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.2/PrismPlayer-2.2.apk",
-    "sha256": "dbce167b7c72a39770dec83b3e02aa57059b79fc4f1b810a9110d3ce559263c9",
-    "size": 49934515,
-    "notes": "Prism 2.2: control the whole TV from your phone even when the TV hides developer options. New Prism Keyboard gives the phone arrows, OK, Back and typing (with Search) in every app, YouTube included, with no USB debugging. A step-by-step Whole-TV control assistant opens the Android settings pages your TV maker hides. HDMI & inputs screen, with HDMI shown right inside Prism when the TV allows it. Check for updates now installs in one press. The phone touchpad presses arrows when the TV can't take mouse taps. Remote help: a computer on your Wi-Fi can check the TV and see its screen (only when you allow it). Nothing changes the TV's own system, and everything can be switched back."
+    "versionCode": 7,
+    "versionName": "2.3",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.3/PrismPlayer-2.3.apk",
+    "sha256": "7b594446b8ecf842f8889f09f62947455b097ccbcd9b9ae82c35bf2aea89c9e1",
+    "size": 49936967,
+    "notes": "Prism 2.3: works with TVs that use their own settings app (like CVTE/Droidlogic TVs). Whole-TV control now opens the TV maker's own keyboard and accessibility pages, the Source button opens the TV's own input list, HDMI tiles hand over to it when needed, and Picture & sound opens the TV's own menu. Remote help can open pages on the TV. Fixes wrong apps showing as TV inputs."
   },
   "tv4": {
-    "versionCode": 6,
-    "versionName": "2.2-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.2/PrismPlayer-2.2-Android4.4.apk",
-    "sha256": "69ccccee22d3a6448a1b72bd76f64a3ab5bd309a120818fd1e8a482e63b6ce57",
-    "size": 23286950,
-    "notes": "Prism 2.2: control the whole TV from your phone even when the TV hides developer options. New Prism Keyboard gives the phone arrows, OK, Back and typing (with Search) in every app, YouTube included, with no USB debugging. A step-by-step Whole-TV control assistant opens the Android settings pages your TV maker hides. HDMI & inputs screen, with HDMI shown right inside Prism when the TV allows it. Check for updates now installs in one press. The phone touchpad presses arrows when the TV can't take mouse taps. Remote help: a computer on your Wi-Fi can check the TV and see its screen (only when you allow it). Nothing changes the TV's own system, and everything can be switched back."
+    "versionCode": 7,
+    "versionName": "2.3-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.3/PrismPlayer-2.3-Android4.4.apk",
+    "sha256": "67b351dccfe113ed7d441ad96071fbc6eb69ee06613d7035f1b5a51cc53b873b",
+    "size": 23289250,
+    "notes": "Prism 2.3: works with TVs that use their own settings app (like CVTE/Droidlogic TVs). Whole-TV control now opens the TV maker's own keyboard and accessibility pages, the Source button opens the TV's own input list, HDMI tiles hand over to it when needed, and Picture & sound opens the TV's own menu. Remote help can open pages on the TV. Fixes wrong apps showing as TV inputs."
   },
   "phone": {
     "versionCode": 3,
     "versionName": "2.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.2/PrismRemote-2.2.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.3/PrismRemote-2.2.apk",
     "sha256": "32001346b1f8017407e6c0901dd4514e3e7d3d10e3450133f5927670a4ab5190",
     "size": 1347700,
-    "notes": "Prism 2.2: control the whole TV from your phone even when the TV hides developer options. New Prism Keyboard gives the phone arrows, OK, Back and typing (with Search) in every app, YouTube included, with no USB debugging. A step-by-step Whole-TV control assistant opens the Android settings pages your TV maker hides. HDMI & inputs screen, with HDMI shown right inside Prism when the TV allows it. Check for updates now installs in one press. The phone touchpad presses arrows when the TV can't take mouse taps. Remote help: a computer on your Wi-Fi can check the TV and see its screen (only when you allow it). Nothing changes the TV's own system, and everything can be switched back."
+    "notes": "Prism 2.3: works with TVs that use their own settings app (like CVTE/Droidlogic TVs). Whole-TV control now opens the TV maker's own keyboard and accessibility pages, the Source button opens the TV's own input list, HDMI tiles hand over to it when needed, and Picture & sound opens the TV's own menu. Remote help can open pages on the TV. Fixes wrong apps showing as TV inputs."
   }
 }
