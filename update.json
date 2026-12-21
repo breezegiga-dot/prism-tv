@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v2.6",
+  "tag": "v2.7",
   "tv": {
-    "versionCode": 10,
-    "versionName": "2.6",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.6/PrismPlayer-2.6.apk",
-    "sha256": "4241656abce83e8904f03362607e4efe20a931f1e2fc52a88f3c263bb2470bbc",
-    "size": 49938959,
-    "notes": "Prism 2.6: input tiles find every input in the TV's Source list, even ones scrolled out of view (like ATV / antenna). Remote help presses on-screen buttons more reliably."
+    "versionCode": 11,
+    "versionName": "2.7",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.7/PrismPlayer-2.7.apk",
+    "sha256": "2cd81d316189340e9d8f4ab361a2d4d0974d9ad0ea06c3e800d2fe4135da84f5",
+    "size": 49958183,
+    "notes": "Prism 2.7: one new home for the whole TV. The Prism Player icon now opens Prism Home: tabs for Home, Media, Apps, TV and Settings, a big title panel that follows what you're on, soft cinematic backgrounds, and rows of your USB movies, TV shows, music and photos. New photo viewer with slideshow. A smooth animated volume display. Glassy new app tiles and Prism logo. Prism Player's library is one press away in Media."
   },
   "tv4": {
-    "versionCode": 10,
-    "versionName": "2.6-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.6/PrismPlayer-2.6-Android4.4.apk",
-    "sha256": "cc89bb7a458f576ccf9c0ecb8064f8ff351d58c5f73f18c2c430ac7bd2b35f62",
-    "size": 23291670,
-    "notes": "Prism 2.6: input tiles find every input in the TV's Source list, even ones scrolled out of view (like ATV / antenna). Remote help presses on-screen buttons more reliably."
+    "versionCode": 11,
+    "versionName": "2.7-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.7/PrismPlayer-2.7-Android4.4.apk",
+    "sha256": "6c5ea3f618e2445d9104babc98f2ef356a5077791e9ded00f4740a75c96896f7",
+    "size": 23309613,
+    "notes": "Prism 2.7: one new home for the whole TV. The Prism Player icon now opens Prism Home: tabs for Home, Media, Apps, TV and Settings, a big title panel that follows what you're on, soft cinematic backgrounds, and rows of your USB movies, TV shows, music and photos. New photo viewer with slideshow. A smooth animated volume display. Glassy new app tiles and Prism logo. Prism Player's library is one press away in Media."
   },
   "phone": {
     "versionCode": 3,
     "versionName": "2.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.6/PrismRemote-2.2.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.7/PrismRemote-2.2.apk",
     "sha256": "32001346b1f8017407e6c0901dd4514e3e7d3d10e3450133f5927670a4ab5190",
     "size": 1347700,
-    "notes": "Prism 2.6: input tiles find every input in the TV's Source list, even ones scrolled out of view (like ATV / antenna). Remote help presses on-screen buttons more reliably."
+    "notes": "Prism 2.7: one new home for the whole TV. The Prism Player icon now opens Prism Home: tabs for Home, Media, Apps, TV and Settings, a big title panel that follows what you're on, soft cinematic backgrounds, and rows of your USB movies, TV shows, music and photos. New photo viewer with slideshow. A smooth animated volume display. Glassy new app tiles and Prism logo. Prism Player's library is one press away in Media."
   }
 }
