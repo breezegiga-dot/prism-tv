@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v3.2",
+  "tag": "v3.3",
   "tv": {
-    "versionCode": 17,
-    "versionName": "3.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.2/PrismPlayer-3.2.apk",
-    "sha256": "4b4186da11005d5dfd70322db4902b8e3488c98d1de9c5a68d42e3787772b76f",
-    "size": 50468546,
-    "notes": "Prism 3.2: On Android 4.4 TVs, switching off with the TV's own remote now switches the TV fully off, so it always comes back on properly: no more black screen after standby and no more unplugging. The TV's quick standby could not wake up on these TVs; Prism now stops it the moment it starts and switches the TV off the clean way instead. You can change this in Settings, Power button. Nothing changes on Android 9 TVs."
+    "versionCode": 18,
+    "versionName": "3.3",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.3/PrismPlayer-3.3.apk",
+    "sha256": "d937fbb66b08c6016d24d2cbc62113601e07253cc993d9666e042ac198934b04",
+    "size": 50473014,
+    "notes": "Prism 3.3: Android 4.4 TVs get the TV itself in Prism. Watch TV shows the TV's own inputs (TV, AV, HDMI) and its whole channel list: pick one and it plays full screen, number keys jump straight to a channel, and CH+ / CH- step through them. Prism Home, the TV Guide key and the phone remote's TV page all work with it. The TV remote's Power button now puts these TVs to sleep with the screen off, and pressing it again wakes them at once with the picture back: no black screen, no unplugging. Android 9 TVs: small fixes only."
   },
   "tv4": {
-    "versionCode": 17,
-    "versionName": "3.2-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.2/PrismPlayer-3.2-Android4.4.apk",
-    "sha256": "ced905bbcf0a741ce9553bc0281dff954a28a4413774ea786f6510c71e1cfddd",
-    "size": 23826911,
-    "notes": "Prism 3.2: On Android 4.4 TVs, switching off with the TV's own remote now switches the TV fully off, so it always comes back on properly: no more black screen after standby and no more unplugging. The TV's quick standby could not wake up on these TVs; Prism now stops it the moment it starts and switches the TV off the clean way instead. You can change this in Settings, Power button. Nothing changes on Android 9 TVs."
+    "versionCode": 18,
+    "versionName": "3.3-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.3/PrismPlayer-3.3-Android4.4.apk",
+    "sha256": "fb39f566c6022be329b2864cc64d0d001c25ea3fe45400f7be8221c67dcd0ecc",
+    "size": 23836702,
+    "notes": "Prism 3.3: Android 4.4 TVs get the TV itself in Prism. Watch TV shows the TV's own inputs (TV, AV, HDMI) and its whole channel list: pick one and it plays full screen, number keys jump straight to a channel, and CH+ / CH- step through them. Prism Home, the TV Guide key and the phone remote's TV page all work with it. The TV remote's Power button now puts these TVs to sleep with the screen off, and pressing it again wakes them at once with the picture back: no black screen, no unplugging. Android 9 TVs: small fixes only."
   },
   "phone": {
     "versionCode": 6,
     "versionName": "3.0",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.2/PrismRemote-3.0.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.3/PrismRemote-3.0.apk",
     "sha256": "c186d0ffc133b714d5fad60e7e72df6cbff429b7650b725ae0d42799768bc16e",
     "size": 1380608,
-    "notes": "Prism 3.2: On Android 4.4 TVs, switching off with the TV's own remote now switches the TV fully off, so it always comes back on properly: no more black screen after standby and no more unplugging. The TV's quick standby could not wake up on these TVs; Prism now stops it the moment it starts and switches the TV off the clean way instead. You can change this in Settings, Power button. Nothing changes on Android 9 TVs."
+    "notes": "Prism 3.3: Android 4.4 TVs get the TV itself in Prism. Watch TV shows the TV's own inputs (TV, AV, HDMI) and its whole channel list: pick one and it plays full screen, number keys jump straight to a channel, and CH+ / CH- step through them. Prism Home, the TV Guide key and the phone remote's TV page all work with it. The TV remote's Power button now puts these TVs to sleep with the screen off, and pressing it again wakes them at once with the picture back: no black screen, no unplugging. Android 9 TVs: small fixes only."
   }
 }
