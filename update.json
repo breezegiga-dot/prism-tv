@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v3.0",
+  "tag": "v3.1",
   "tv": {
-    "versionCode": 15,
-    "versionName": "3.0",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.0/PrismPlayer-3.0.apk",
-    "sha256": "5228077f276e76b19c4d3c28e50e91a877a31773738ebf1a1b473521bd072711",
-    "size": 50465354,
-    "notes": "Prism 3.0: A phone remote for everyone: scan the code on Prism Home with any phone, iPhone too, and the remote opens in its browser with nothing to install. The phone remote's Power button now switches the TV off. On TVs whose quick standby woke up to a black screen, Power now switches the TV fully off, so it always starts properly. A new screen saver turns the TV into a frame: designs and paintings with no people, shown whole in a mat like a picture on the wall, plus great architecture from around the world. Older TVs are much smoother: Prism does far less in the background, shows still pictures instead of endless animation, and frees memory for the app you open. Casting from a phone now works on Android 4 TVs, the App Store has many more hand-picked apps, and the code on Android 4 TVs opens the web remote on iPhones."
+    "versionCode": 16,
+    "versionName": "3.1",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.1/PrismPlayer-3.1.apk",
+    "sha256": "450039dd0ee87677fc722e798720e1fd1d6995e6814ca8a7be76aff936c0f08d",
+    "size": 50465234,
+    "notes": "Prism 3.1: The screen saver now shows wallpapers that fill the whole screen: famous pictures of Earth and space from NASA and ESA, nature, landscapes, great buildings and designs, each with its name and credit. There are no pictures of people. Paintings in a frame are still there if you pick them in Screen saver settings, and What's new after a small update now shows only what changed."
   },
   "tv4": {
-    "versionCode": 15,
-    "versionName": "3.0-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.0/PrismPlayer-3.0-Android4.4.apk",
-    "sha256": "0dcd2e823d7b0168147d8d8311ee624825a0e310c558b7c3345a3eb66438bc1f",
-    "size": 23823699,
-    "notes": "Prism 3.0: A phone remote for everyone: scan the code on Prism Home with any phone, iPhone too, and the remote opens in its browser with nothing to install. The phone remote's Power button now switches the TV off. On TVs whose quick standby woke up to a black screen, Power now switches the TV fully off, so it always starts properly. A new screen saver turns the TV into a frame: designs and paintings with no people, shown whole in a mat like a picture on the wall, plus great architecture from around the world. Older TVs are much smoother: Prism does far less in the background, shows still pictures instead of endless animation, and frees memory for the app you open. Casting from a phone now works on Android 4 TVs, the App Store has many more hand-picked apps, and the code on Android 4 TVs opens the web remote on iPhones."
+    "versionCode": 16,
+    "versionName": "3.1-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.1/PrismPlayer-3.1-Android4.4.apk",
+    "sha256": "bee7a136e94bca8240824f446d699882d05a8b4b2046292dc2b9cc78bb513f99",
+    "size": 23823514,
+    "notes": "Prism 3.1: The screen saver now shows wallpapers that fill the whole screen: famous pictures of Earth and space from NASA and ESA, nature, landscapes, great buildings and designs, each with its name and credit. There are no pictures of people. Paintings in a frame are still there if you pick them in Screen saver settings, and What's new after a small update now shows only what changed."
   },
   "phone": {
     "versionCode": 6,
     "versionName": "3.0",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.0/PrismRemote-3.0.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.1/PrismRemote-3.0.apk",
     "sha256": "c186d0ffc133b714d5fad60e7e72df6cbff429b7650b725ae0d42799768bc16e",
     "size": 1380608,
-    "notes": "Prism 3.0: A phone remote for everyone: scan the code on Prism Home with any phone, iPhone too, and the remote opens in its browser with nothing to install. The phone remote's Power button now switches the TV off. On TVs whose quick standby woke up to a black screen, Power now switches the TV fully off, so it always starts properly. A new screen saver turns the TV into a frame: designs and paintings with no people, shown whole in a mat like a picture on the wall, plus great architecture from around the world. Older TVs are much smoother: Prism does far less in the background, shows still pictures instead of endless animation, and frees memory for the app you open. Casting from a phone now works on Android 4 TVs, the App Store has many more hand-picked apps, and the code on Android 4 TVs opens the web remote on iPhones."
+    "notes": "Prism 3.1: The screen saver now shows wallpapers that fill the whole screen: famous pictures of Earth and space from NASA and ESA, nature, landscapes, great buildings and designs, each with its name and credit. There are no pictures of people. Paintings in a frame are still there if you pick them in Screen saver settings, and What's new after a small update now shows only what changed."
   }
 }
