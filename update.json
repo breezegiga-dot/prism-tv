@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v2.3",
+  "tag": "v2.4",
   "tv": {
-    "versionCode": 7,
-    "versionName": "2.3",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.3/PrismPlayer-2.3.apk",
-    "sha256": "7b594446b8ecf842f8889f09f62947455b097ccbcd9b9ae82c35bf2aea89c9e1",
-    "size": 49936967,
-    "notes": "Prism 2.3: works with TVs that use their own settings app (like CVTE/Droidlogic TVs). Whole-TV control now opens the TV maker's own keyboard and accessibility pages, the Source button opens the TV's own input list, HDMI tiles hand over to it when needed, and Picture & sound opens the TV's own menu. Remote help can open pages on the TV. Fixes wrong apps showing as TV inputs."
+    "versionCode": 8,
+    "versionName": "2.4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.4/PrismPlayer-2.4.apk",
+    "sha256": "6540104d2d6902f16516c58f3b2c2b8fae3a1dca800193edb99b8f2d937eaef6",
+    "size": 49938583,
+    "notes": "Prism 2.4: HDMI 1-3, AV and antenna tiles switch a CVTE TV straight to that input, like its own Source menu. Typing from the phone now works in YouTube's own search keyboard, letter by letter, and results show as you type. Remote help can press on-screen buttons by name. Safety note in Whole-TV control for TVs whose debugging has no password."
   },
   "tv4": {
-    "versionCode": 7,
-    "versionName": "2.3-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.3/PrismPlayer-2.3-Android4.4.apk",
-    "sha256": "67b351dccfe113ed7d441ad96071fbc6eb69ee06613d7035f1b5a51cc53b873b",
-    "size": 23289250,
-    "notes": "Prism 2.3: works with TVs that use their own settings app (like CVTE/Droidlogic TVs). Whole-TV control now opens the TV maker's own keyboard and accessibility pages, the Source button opens the TV's own input list, HDMI tiles hand over to it when needed, and Picture & sound opens the TV's own menu. Remote help can open pages on the TV. Fixes wrong apps showing as TV inputs."
+    "versionCode": 8,
+    "versionName": "2.4-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.4/PrismPlayer-2.4-Android4.4.apk",
+    "sha256": "720619a546d613cf3c0899b7b975bf88a685c7ae4b2c065dd03ea56aebf1caf2",
+    "size": 23291309,
+    "notes": "Prism 2.4: HDMI 1-3, AV and antenna tiles switch a CVTE TV straight to that input, like its own Source menu. Typing from the phone now works in YouTube's own search keyboard, letter by letter, and results show as you type. Remote help can press on-screen buttons by name. Safety note in Whole-TV control for TVs whose debugging has no password."
   },
   "phone": {
     "versionCode": 3,
     "versionName": "2.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.3/PrismRemote-2.2.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.4/PrismRemote-2.2.apk",
     "sha256": "32001346b1f8017407e6c0901dd4514e3e7d3d10e3450133f5927670a4ab5190",
     "size": 1347700,
-    "notes": "Prism 2.3: works with TVs that use their own settings app (like CVTE/Droidlogic TVs). Whole-TV control now opens the TV maker's own keyboard and accessibility pages, the Source button opens the TV's own input list, HDMI tiles hand over to it when needed, and Picture & sound opens the TV's own menu. Remote help can open pages on the TV. Fixes wrong apps showing as TV inputs."
+    "notes": "Prism 2.4: HDMI 1-3, AV and antenna tiles switch a CVTE TV straight to that input, like its own Source menu. Typing from the phone now works in YouTube's own search keyboard, letter by letter, and results show as you type. Remote help can press on-screen buttons by name. Safety note in Whole-TV control for TVs whose debugging has no password."
   }
 }
