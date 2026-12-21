@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v2.8.1",
+  "tag": "v2.9",
   "tv": {
-    "versionCode": 13,
-    "versionName": "2.8.1",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.8.1/PrismPlayer-2.8.1.apk",
-    "sha256": "107171b6abf10e154846a09b7f11423d68327547370d4f8e8b8506303386620b",
-    "size": 50214807,
-    "notes": "Prism 2.8.1: Live TV and a fresh new look. The TV Guide now finds your channels: the first time it opens, the TV asks to let Prism read its TV listings. Choose Allow. New TV Guide: see every channel with a live preview, press OK to watch full screen, flip with up/down or CH+/CH-, or type a number to jump. Watch TV now sits right under your apps on Home, with its own TV tab. A 7-day weather forecast with animated icons and the chance of rain, plus a heads-up when rain is coming. 65 hand-picked landscape and city wallpapers that change every few hours (or soft moving colours), also on the screen saver. The screen saver clock is never cut off any more. The phone remote has a new Live TV card: guide, last channel, channel number and your channel list."
+    "versionCode": 14,
+    "versionName": "2.9",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.9/PrismPlayer-2.9.apk",
+    "sha256": "3c153e0edf1aac4ff3b71e716fcdbcf8764704cb23b45b02122e5d8c1bc16bc3",
+    "size": 50248207,
+    "notes": "Prism 2.9: See your TV screen live on your phone. It now starts by itself, with no setup, in the Prism Remote app and in the phone's browser, and a small red tag on the TV shows while it's shared. Casting your phone to the TV is much faster: the picture is made for your TV's screen, sent with very little delay, and skips ahead instead of falling behind when the Wi-Fi is busy. Press OK on the TV while casting to see the delay and speed. The phone remote's buttons now react the moment you touch them, every time, and holding an arrow or volume keeps pressing. Presses reach the TV faster: the connection stays open and the TV's Wi-Fi stays awake while you use the remote. Prism Remote now keeps itself up to date. On Android 4.4 TVs the phone shows Prism's own screens."
   },
   "tv4": {
-    "versionCode": 13,
-    "versionName": "2.8.1-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.8.1/PrismPlayer-2.8.1-Android4.4.apk",
-    "sha256": "24be83b0199cd76680201035214493ad6926dc0bda08caf358b3e053c0b3ba23",
-    "size": 23570220,
-    "notes": "Prism 2.8.1: Live TV and a fresh new look. The TV Guide now finds your channels: the first time it opens, the TV asks to let Prism read its TV listings. Choose Allow. New TV Guide: see every channel with a live preview, press OK to watch full screen, flip with up/down or CH+/CH-, or type a number to jump. Watch TV now sits right under your apps on Home, with its own TV tab. A 7-day weather forecast with animated icons and the chance of rain, plus a heads-up when rain is coming. 65 hand-picked landscape and city wallpapers that change every few hours (or soft moving colours), also on the screen saver. The screen saver clock is never cut off any more. The phone remote has a new Live TV card: guide, last channel, channel number and your channel list."
+    "versionCode": 14,
+    "versionName": "2.9-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.9/PrismPlayer-2.9-Android4.4.apk",
+    "sha256": "29e06ca1868f4a0be6166763a720d5cd98af926b62f37ddd6d5b172e415e88e7",
+    "size": 23601712,
+    "notes": "Prism 2.9: See your TV screen live on your phone. It now starts by itself, with no setup, in the Prism Remote app and in the phone's browser, and a small red tag on the TV shows while it's shared. Casting your phone to the TV is much faster: the picture is made for your TV's screen, sent with very little delay, and skips ahead instead of falling behind when the Wi-Fi is busy. Press OK on the TV while casting to see the delay and speed. The phone remote's buttons now react the moment you touch them, every time, and holding an arrow or volume keeps pressing. Presses reach the TV faster: the connection stays open and the TV's Wi-Fi stays awake while you use the remote. Prism Remote now keeps itself up to date. On Android 4.4 TVs the phone shows Prism's own screens."
   },
   "phone": {
-    "versionCode": 4,
-    "versionName": "2.8",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.8.1/PrismRemote-2.8.apk",
-    "sha256": "c9d58afc8cca42874cc7b26d0a8f494f2f86d01364c2e550e36a2bb64aca0ae1",
-    "size": 1364084,
-    "notes": "Prism 2.8.1: Live TV and a fresh new look. The TV Guide now finds your channels: the first time it opens, the TV asks to let Prism read its TV listings. Choose Allow. New TV Guide: see every channel with a live preview, press OK to watch full screen, flip with up/down or CH+/CH-, or type a number to jump. Watch TV now sits right under your apps on Home, with its own TV tab. A 7-day weather forecast with animated icons and the chance of rain, plus a heads-up when rain is coming. 65 hand-picked landscape and city wallpapers that change every few hours (or soft moving colours), also on the screen saver. The screen saver clock is never cut off any more. The phone remote has a new Live TV card: guide, last channel, channel number and your channel list."
+    "versionCode": 5,
+    "versionName": "2.9",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.9/PrismRemote-2.9.apk",
+    "sha256": "923af26cc3d0ca065978dbc9105e7ae796c3ea62d1cbf052aa4aa548057a7327",
+    "size": 1380608,
+    "notes": "Prism 2.9: See your TV screen live on your phone. It now starts by itself, with no setup, in the Prism Remote app and in the phone's browser, and a small red tag on the TV shows while it's shared. Casting your phone to the TV is much faster: the picture is made for your TV's screen, sent with very little delay, and skips ahead instead of falling behind when the Wi-Fi is busy. Press OK on the TV while casting to see the delay and speed. The phone remote's buttons now react the moment you touch them, every time, and holding an arrow or volume keeps pressing. Presses reach the TV faster: the connection stays open and the TV's Wi-Fi stays awake while you use the remote. Prism Remote now keeps itself up to date. On Android 4.4 TVs the phone shows Prism's own screens."
   }
 }
