@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v2.1",
+  "tag": "v2.2",
   "tv": {
-    "versionCode": 5,
-    "versionName": "2.1",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.1/PrismPlayer-2.1.apk",
-    "sha256": "d8fefc7878705a13a990c10b381146461aedb170a66166f2811c06fb3c654815",
-    "size": 49912027,
-    "notes": "Prism 2.1: Prism Home, a premium launcher for the whole TV. Big clock, weather and a new picture every day; your favourite apps, continue watching, HDMI / AV / antenna inputs, the TV's own settings and menus, recently used apps and app categories. Quick settings (volume, brightness, sleep timer, Wi-Fi), search, ambient screen saver, kids lock with PIN, hide apps, TV Cleanup to turn off bloat and ads (everything can be turned back on). The TV's original launcher is always one click away: the swap button, hold BACK, or the phone remote. Smooth animations everywhere."
+    "versionCode": 6,
+    "versionName": "2.2",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.2/PrismPlayer-2.2.apk",
+    "sha256": "dbce167b7c72a39770dec83b3e02aa57059b79fc4f1b810a9110d3ce559263c9",
+    "size": 49934515,
+    "notes": "Prism 2.2: control the whole TV from your phone even when the TV hides developer options. New Prism Keyboard gives the phone arrows, OK, Back and typing (with Search) in every app, YouTube included, with no USB debugging. A step-by-step Whole-TV control assistant opens the Android settings pages your TV maker hides. HDMI & inputs screen, with HDMI shown right inside Prism when the TV allows it. Check for updates now installs in one press. The phone touchpad presses arrows when the TV can't take mouse taps. Remote help: a computer on your Wi-Fi can check the TV and see its screen (only when you allow it). Nothing changes the TV's own system, and everything can be switched back."
   },
   "tv4": {
-    "versionCode": 5,
-    "versionName": "2.1-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.1/PrismPlayer-2.1-Android4.4.apk",
-    "sha256": "e4d9ab29936beb88dc531634b012eb9d4e6f0edd837c8b981eb86123e5e1020c",
-    "size": 23264711,
-    "notes": "Prism 2.1: Prism Home, a premium launcher for the whole TV. Big clock, weather and a new picture every day; your favourite apps, continue watching, HDMI / AV / antenna inputs, the TV's own settings and menus, recently used apps and app categories. Quick settings (volume, brightness, sleep timer, Wi-Fi), search, ambient screen saver, kids lock with PIN, hide apps, TV Cleanup to turn off bloat and ads (everything can be turned back on). The TV's original launcher is always one click away: the swap button, hold BACK, or the phone remote. Smooth animations everywhere."
+    "versionCode": 6,
+    "versionName": "2.2-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.2/PrismPlayer-2.2-Android4.4.apk",
+    "sha256": "69ccccee22d3a6448a1b72bd76f64a3ab5bd309a120818fd1e8a482e63b6ce57",
+    "size": 23286950,
+    "notes": "Prism 2.2: control the whole TV from your phone even when the TV hides developer options. New Prism Keyboard gives the phone arrows, OK, Back and typing (with Search) in every app, YouTube included, with no USB debugging. A step-by-step Whole-TV control assistant opens the Android settings pages your TV maker hides. HDMI & inputs screen, with HDMI shown right inside Prism when the TV allows it. Check for updates now installs in one press. The phone touchpad presses arrows when the TV can't take mouse taps. Remote help: a computer on your Wi-Fi can check the TV and see its screen (only when you allow it). Nothing changes the TV's own system, and everything can be switched back."
   },
   "phone": {
-    "versionCode": 2,
-    "versionName": "2.1",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.1/PrismRemote-2.1.apk",
-    "sha256": "5ce65c649143e3efd88b892a7f7147e370a4adaede2335f4e7a5edc1680c999b",
+    "versionCode": 3,
+    "versionName": "2.2",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v2.2/PrismRemote-2.2.apk",
+    "sha256": "32001346b1f8017407e6c0901dd4514e3e7d3d10e3450133f5927670a4ab5190",
     "size": 1347700,
-    "notes": "Prism 2.1: Prism Home, a premium launcher for the whole TV. Big clock, weather and a new picture every day; your favourite apps, continue watching, HDMI / AV / antenna inputs, the TV's own settings and menus, recently used apps and app categories. Quick settings (volume, brightness, sleep timer, Wi-Fi), search, ambient screen saver, kids lock with PIN, hide apps, TV Cleanup to turn off bloat and ads (everything can be turned back on). The TV's original launcher is always one click away: the swap button, hold BACK, or the phone remote. Smooth animations everywhere."
+    "notes": "Prism 2.2: control the whole TV from your phone even when the TV hides developer options. New Prism Keyboard gives the phone arrows, OK, Back and typing (with Search) in every app, YouTube included, with no USB debugging. A step-by-step Whole-TV control assistant opens the Android settings pages your TV maker hides. HDMI & inputs screen, with HDMI shown right inside Prism when the TV allows it. Check for updates now installs in one press. The phone touchpad presses arrows when the TV can't take mouse taps. Remote help: a computer on your Wi-Fi can check the TV and see its screen (only when you allow it). Nothing changes the TV's own system, and everything can be switched back."
   }
 }
