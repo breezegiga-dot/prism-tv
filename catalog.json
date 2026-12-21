@@ -1,94 +1,331 @@
 {
-  "apps": [
-    {
-      "id": "smarttube",
-      "name": "SmartTube (YouTube)",
-      "desc": "YouTube made for TV remotes. Runs on Android 4.2 and newer, no Google services needed. An unofficial open-source app, not made by Google.",
-      "pkg": "org.smarttube.stable",
-      "minSdk": 17,
-      "color": "#DC2626",
-      "icon": "movie",
-      "featured": true,
-      "github": "yuliskov/SmartTube",
-      "tagRegex": ".*s",
-      "assetRegex": "SmartTube_stable_.*_{abi}\\.apk",
-      "cert": "109735aa24fe85e2e1623ebb3b1ecc4bf4263f4c6374e4411d646bfa2eda482a"
-    },
-    {
-      "id": "vlc",
-      "name": "VLC",
-      "desc": "The classic media player, from VideoLAN.",
-      "pkg": "org.videolan.vlc",
-      "minSdk": 17,
-      "color": "#EA580C",
-      "icon": "play",
-      "url": "https://get.videolan.org/vlc-android/3.7.1/VLC-Android-3.7.1-{abi}.apk"
-    },
-    {
-      "id": "firefox-old",
-      "name": "Firefox (last for old Android)",
-      "desc": "A web browser that still opens modern sites on Android 4.x. Mozilla no longer updates this version. Use Phone Connect's touchpad to move the pointer.",
-      "pkg": "org.mozilla.firefox",
-      "minSdk": 16,
-      "maxSdk": 20,
-      "color": "#7C3AED",
-      "icon": "search",
-      "url": "https://ftp.mozilla.org/pub/mobile/releases/68.11.0/android-api-16/multi/fennec-68.11.0.multi.android-arm.apk"
-    },
-    {
-      "id": "tvbro",
-      "name": "TV Bro browser",
-      "desc": "A web browser designed for TV remotes.",
-      "pkg": "com.phlox.tvwebbrowser",
-      "minSdk": 26,
-      "color": "#0891B2",
-      "icon": "search",
-      "github": "truefedex/tv-bro",
-      "assetRegex": "tvbro-.*-generic-geckoIncluded-{abi}\\.apk"
-    },
-    {
-      "id": "kodi",
-      "name": "Kodi",
-      "desc": "Media center for movies, music and add-ons.",
-      "pkg": "org.xbmc.kodi",
-      "minSdk": 24,
-      "color": "#2563EB",
-      "icon": "tv",
-      "url": "https://mirrors.kodi.tv/releases/android/{dir}/kodi-21.3-Omega-{abi}.apk",
-      "abiNames": { "armeabi-v7a": "armeabi-v7a", "arm64-v8a": "arm64-v8a" }
-    },
-    {
-      "id": "jellyfin",
-      "name": "Jellyfin",
-      "desc": "Watch your own media server on the TV.",
-      "pkg": "org.jellyfin.androidtv",
-      "minSdk": 23,
-      "color": "#6D28D9",
-      "icon": "playlist",
-      "github": "jellyfin/jellyfin-androidtv",
-      "assetRegex": "jellyfin-androidtv-v.*-release\\.apk"
-    },
-    {
-      "id": "moonlight",
-      "name": "Moonlight",
-      "desc": "Stream PC games to the TV from an NVIDIA or Sunshine host.",
-      "pkg": "com.limelight",
-      "minSdk": 21,
-      "color": "#059669",
-      "icon": "flash",
-      "github": "moonlight-stream/moonlight-android",
-      "assetRegex": "app-nonRoot-release\\.apk"
-    },
-    {
-      "id": "newpipe",
-      "name": "NewPipe",
-      "desc": "Lightweight open-source YouTube client. Made mainly for phones, also works with a remote.",
-      "pkg": "org.schabi.newpipe",
-      "minSdk": 21,
-      "color": "#B91C1C",
-      "icon": "movie",
-      "github": "TeamNewPipe/NewPipe",
-      "assetRegex": "NewPipe_v.*\\.apk"
-    }
-  ]
+ "apps": [
+  {
+   "id": "smarttube",
+   "name": "SmartTube (YouTube)",
+   "desc": "YouTube made for TV remotes, no Google services needed. An unofficial app, not made by Google.",
+   "pkg": "org.smarttube.stable",
+   "minSdk": 17,
+   "color": "#DC2626",
+   "icon": "movie",
+   "featured": true,
+   "github": "yuliskov/SmartTube",
+   "tagRegex": ".*s",
+   "assetRegex": "SmartTube_stable_.*_{abi}\\.apk",
+   "cert": "109735aa24fe85e2e1623ebb3b1ecc4bf4263f4c6374e4411d646bfa2eda482a"
+  },
+  {
+   "id": "vlc",
+   "name": "VLC",
+   "desc": "The classic media player from VideoLAN. Plays almost any video or music file.",
+   "pkg": "org.videolan.vlc",
+   "minSdk": 17,
+   "color": "#EA580C",
+   "icon": "play",
+   "url": "https://download.videolan.org/pub/videolan/vlc-android/3.7.2/VLC-Android-3.7.2-{abi}.apk",
+   "abiNames": {
+    "armeabi-v7a": "armeabi-v7a",
+    "arm64-v8a": "arm64-v8a",
+    "x86": "x86",
+    "x86_64": "x86_64"
+   },
+   "cert": "c8768d2cea0c4b622e419b4b4715981946821e4ebc035fb41776cad395a7f68e"
+  },
+  {
+   "id": "kodi",
+   "name": "Kodi",
+   "desc": "Media center for movies, music and add-ons.",
+   "pkg": "org.xbmc.kodi",
+   "minSdk": 21,
+   "color": "#2563EB",
+   "icon": "tv",
+   "url": "https://mirrors.kodi.tv/releases/android/{dir}/kodi-21.3-Omega-{abi}.apk",
+   "abiNames": {
+    "armeabi-v7a": "armeabi-v7a",
+    "arm64-v8a": "arm64-v8a"
+   },
+   "cert": "f517b44b5db5e62a6c1ec55ba47526db7de0d61f6ba26a7987520e293499b8d5"
+  },
+  {
+   "id": "kodi-old",
+   "name": "Kodi 16 (for old Android)",
+   "desc": "The last Kodi that runs on Android 4.x. Plays files from USB and your home network; many online add-ons no longer work.",
+   "pkg": "org.xbmc.kodi",
+   "minSdk": 17,
+   "maxSdk": 20,
+   "color": "#2563EB",
+   "icon": "tv",
+   "url": "https://mirrors.dotsrc.org/kodi/releases/android/arm/old/kodi-16.1-Jarvis-armeabi-v7a.apk",
+   "cert": "f517b44b5db5e62a6c1ec55ba47526db7de0d61f6ba26a7987520e293499b8d5"
+  },
+  {
+   "id": "stremio",
+   "name": "Stremio",
+   "desc": "Media center for movies and series that you extend with add-ons. The official Android TV version.",
+   "pkg": "com.stremio.one",
+   "minSdk": 24,
+   "color": "#7B5BF5",
+   "icon": "movie",
+   "url": "https://dl.strem.io/android/v1.10.4-androidTV/com.stremio.one-1.10.4-{abi}.apk",
+   "abiNames": {
+    "armeabi-v7a": "31048580-armeabi-v7a",
+    "arm64-v8a": "33145732-arm64-v8a",
+    "x86": "32097156-x86",
+    "x86_64": "34194308-x86_64"
+   },
+   "cert": "7e6a979c968f771e3fbcf2c2e8718ce61e708d87caf91fc13e2d4c19a8022c6b"
+  },
+  {
+   "id": "justplayer",
+   "name": "Just Player",
+   "desc": "Simple, powerful video player that plays almost any file. Open your videos with it from a file manager.",
+   "pkg": "com.brouken.player",
+   "minSdk": 24,
+   "color": "#0F766E",
+   "icon": "play",
+   "github": "moneytoo/Player",
+   "assetRegex": "Just\\.Player\\.v[0-9.]+\\.apk",
+   "cert": "3cb97dba57d3d0bc190bae5f1f3a841643bcd9399bc31028ce25775d93d0109d"
+  },
+  {
+   "id": "nova",
+   "name": "Nova Video Player",
+   "desc": "Video player that shows your movies and series with posters and descriptions. Plays from USB and network shares.",
+   "pkg": "org.courville.nova",
+   "minSdk": 23,
+   "color": "#4F46E5",
+   "icon": "play",
+   "github": "nova-video-player/aos-AVP",
+   "assetRegex": "org\\.courville\\.nova-.*-{abi}-release\\.apk",
+   "cert": "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
+  },
+  {
+   "id": "jellyfin",
+   "name": "Jellyfin",
+   "desc": "Watch your own media server on the TV.",
+   "pkg": "org.jellyfin.androidtv",
+   "minSdk": 23,
+   "color": "#6D28D9",
+   "icon": "playlist",
+   "github": "jellyfin/jellyfin-androidtv",
+   "assetRegex": "jellyfin-androidtv-v.*-release\\.apk",
+   "cert": "d881796ed2a67ff6ef9f676828723c6b1fa18e09388962cba4abc4a594a69131"
+  },
+  {
+   "id": "tvbro",
+   "name": "TV Bro browser",
+   "desc": "A web browser made for TV remotes, with its own up-to-date web engine. Large download (about 150 MB).",
+   "pkg": "com.phlox.tvwebbrowser.gecko",
+   "minSdk": 26,
+   "color": "#0891B2",
+   "icon": "search",
+   "github": "truefedex/tv-bro",
+   "assetRegex": "tvbro-.*-generic-geckoIncluded-{abi}\\.apk",
+   "cert": "5aa54ff8346c6aa7659cd6330a3f6fb3ca6971f67f2da42f90909024986f6540"
+  },
+  {
+   "id": "tvbro-lite",
+   "name": "TV Bro Lite browser",
+   "desc": "Small version of TV Bro that uses the TV's built-in web engine. Quick to install, but some sites may not work.",
+   "pkg": "com.phlox.tvwebbrowser",
+   "minSdk": 24,
+   "color": "#06B6D4",
+   "icon": "search",
+   "github": "truefedex/tv-bro",
+   "assetRegex": "tvbro-.*-generic-geckoExcluded\\.apk",
+   "cert": "1e5124be7e7fcb7a6462b47a42a8567863c6fccc6fe7708cd278be4f43047c75"
+  },
+  {
+   "id": "firefox-old",
+   "name": "Firefox (last for old Android)",
+   "desc": "A web browser that still opens modern sites on Android 4.x; Mozilla no longer updates it. Use Phone Connect's touchpad to move the pointer.",
+   "pkg": "org.mozilla.firefox",
+   "minSdk": 16,
+   "maxSdk": 20,
+   "color": "#7C3AED",
+   "icon": "search",
+   "url": "https://ftp.mozilla.org/pub/mobile/releases/68.11.0/android-api-16/multi/fennec-68.11.0.multi.android-arm.apk",
+   "cert": "a78b62a5165b4494b2fead9e76a280d22d937fee6251aece599446b2ea319b04"
+  },
+  {
+   "id": "smarttwitch",
+   "name": "SmartTV Client for Twitch",
+   "desc": "Watch Twitch live streams and videos with the TV remote. An unofficial app, not made by Twitch.",
+   "pkg": "com.fgl27.twitch",
+   "minSdk": 21,
+   "color": "#9146FF",
+   "icon": "movie",
+   "github": "fgl27/SmartTwitchTV",
+   "assetRegex": "SmartTV_twitch_[0-9_]+\\.apk",
+   "cert": "838d9d90b5bcaa89c7376948b0d8da141c2d0cbba3b983b02a0c443dd63744d9"
+  },
+  {
+   "id": "newpipe",
+   "name": "NewPipe",
+   "desc": "Lightweight YouTube app, made mainly for phones but works with a remote. An unofficial app, not made by Google.",
+   "pkg": "org.schabi.newpipe",
+   "minSdk": 23,
+   "color": "#B91C1C",
+   "icon": "movie",
+   "github": "TeamNewPipe/NewPipe",
+   "assetRegex": "NewPipe_v[0-9.]+\\.apk",
+   "cert": "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab"
+  },
+  {
+   "id": "moonlight",
+   "name": "Moonlight",
+   "desc": "Stream PC games to the TV from an NVIDIA or Sunshine host.",
+   "pkg": "com.limelight",
+   "minSdk": 21,
+   "color": "#059669",
+   "icon": "flash",
+   "github": "moonlight-stream/moonlight-android",
+   "assetRegex": "app-nonRoot-release\\.apk",
+   "cert": "d6ce3a4df15060fe488fe52441a549dee4ba199b36e2cb1ed9085cca8bfa1aca"
+  },
+  {
+   "id": "moonlight-old",
+   "name": "Moonlight (for old Android)",
+   "desc": "Stream PC games to the TV from an NVIDIA or Sunshine host. The last version that runs on Android 4.x.",
+   "pkg": "com.limelight",
+   "minSdk": 16,
+   "maxSdk": 20,
+   "color": "#059669",
+   "icon": "flash",
+   "url": "https://github.com/moonlight-stream/moonlight-android/releases/download/v12.1/app-nonRoot-release.apk",
+   "cert": "d6ce3a4df15060fe488fe52441a549dee4ba199b36e2cb1ed9085cca8bfa1aca"
+  },
+  {
+   "id": "retroarch",
+   "name": "RetroArch",
+   "desc": "Play classic console games with emulators. Needs a game controller; large download (about 200 MB).",
+   "pkg": "com.retroarch",
+   "minSdk": 16,
+   "color": "#1F2937",
+   "icon": "game",
+   "url": "https://buildbot.libretro.com/stable/1.22.2/android/RetroArch.apk",
+   "cert": "d7a5eab30902c9b2775af6fb4eac2d294a64634fb47dd1382bc3ac5bf669982e"
+  },
+  {
+   "id": "ppsspp",
+   "name": "PPSSPP",
+   "desc": "PSP game emulator. Needs a game controller and your own game files.",
+   "pkg": "org.ppsspp.ppsspp",
+   "minSdk": 21,
+   "color": "#D97706",
+   "icon": "game",
+   "url": "https://www.ppsspp.org/files/2_0_1/ppsspp.apk",
+   "cert": "c5342629df16762391907b3297aad122b4c1a8a9e608dfb94217a08e3bbf13a2"
+  },
+  {
+   "id": "ppsspp-old",
+   "name": "PPSSPP (for old Android)",
+   "desc": "PSP game emulator, the last version for Android 4.x. Needs a game controller and your own game files.",
+   "pkg": "org.ppsspp.ppsspp",
+   "minSdk": 9,
+   "maxSdk": 20,
+   "color": "#D97706",
+   "icon": "game",
+   "url": "https://www.ppsspp.org/files/1_19_3/ppsspp.apk",
+   "cert": "c5342629df16762391907b3297aad122b4c1a8a9e608dfb94217a08e3bbf13a2"
+  },
+  {
+   "id": "radiodroid",
+   "name": "RadioDroid",
+   "desc": "Listen to thousands of internet radio stations from around the world.",
+   "pkg": "net.programmierecke.radiodroid2",
+   "minSdk": 25,
+   "color": "#0284C7",
+   "icon": "music",
+   "github": "segler-alex/RadioDroid",
+   "assetRegex": "RadioDroid-free-release-.*\\.apk",
+   "cert": "05750e085d8324b7a466d007408b0ed36cb6528a3cbe627d9bbced02a995a1d1"
+  },
+  {
+   "id": "m3u",
+   "name": "M3U IPTV player",
+   "desc": "Plays your own IPTV channel lists (M3U or Xtream). No channels are included.",
+   "pkg": "com.m3u.smartphone",
+   "minSdk": 26,
+   "color": "#BE185D",
+   "icon": "tv",
+   "github": "oxyroid/M3UAndroid",
+   "assetRegex": "[0-9.]+_{abi}\\.apk",
+   "cert": "49545adef6b5b670f35249e02ead730971f2f8b4b9fedde1f8faf6b499edd747"
+  },
+  {
+   "id": "totalcmd",
+   "name": "Total Commander",
+   "desc": "File manager that works well with a remote. Copy, move and open files on the TV and USB drives.",
+   "pkg": "com.ghisler.android.TotalCommander",
+   "minSdk": 8,
+   "color": "#CA8A04",
+   "icon": "folder",
+   "url": "https://raw.githubusercontent.com/chrisgch/tca/master/fdroid/repo/tcandroid-down362d-universal.apk",
+   "cert": "e50eb216a57d5eb0b1e67802e783df7b587bdbdc379e3e296f89b49ed32f00fd"
+  },
+  {
+   "id": "materialfiles",
+   "name": "Material Files",
+   "desc": "Simple, clean file manager. Also opens shared folders on your network (SMB, FTP, WebDAV).",
+   "pkg": "me.zhanghai.android.files",
+   "minSdk": 23,
+   "color": "#475569",
+   "icon": "folder",
+   "github": "zhanghai/MaterialFiles",
+   "assetRegex": "app-release-universal\\.apk",
+   "cert": "873b9b60c77cf7f3cd5fae66d0fe112c4a86973e118ee8a29c346c4c673c97f0"
+  },
+  {
+   "id": "localsend",
+   "name": "LocalSend",
+   "desc": "Send photos, videos and files between your phone, computer and TV over Wi-Fi. Needs LocalSend on the other device too.",
+   "pkg": "org.localsend.localsend_app",
+   "minSdk": 24,
+   "color": "#0E7490",
+   "icon": "cloud",
+   "github": "localsend/localsend",
+   "assetRegex": "LocalSend-[0-9.]+-android-{abi}\\.apk",
+   "abiNames": {
+    "armeabi-v7a": "arm32v7",
+    "arm64-v8a": "arm64v8",
+    "x86_64": "x64"
+   },
+   "cert": "3220c353a73cfbd0c2f3052471c445324cf452bcba26de1c473a52fe5c44e1d6"
+  },
+  {
+   "id": "aerialviews",
+   "name": "Aerial Views",
+   "desc": "Screensaver with beautiful aerial videos of cities and nature, or your own photos and videos.",
+   "pkg": "com.neilturner.aerialviews",
+   "minSdk": 24,
+   "color": "#0369A1",
+   "icon": "tv",
+   "github": "theothernt/AerialViews",
+   "assetRegex": "aerial-views-[0-9.]+\\.apk",
+   "cert": "383b3b2df6d2b17cec60542c576408b0deae502f37749eb5ac7fef2f206fa51b"
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora Store",
+   "desc": "Get free Google Play apps without a Google account. Unofficial, not made by Google; apps that need Google services may not work.",
+   "pkg": "com.aurora.store",
+   "minSdk": 23,
+   "color": "#F59E0B",
+   "icon": "apps",
+   "url": "https://auroraoss.com/downloads/AuroraStore/Release/AuroraStore-4.8.6.apk",
+   "cert": "4c626157ad02bda3401a7263555f68a79663fc3e13a4d4369a12570941aa280f"
+  },
+  {
+   "id": "fdroid",
+   "name": "F-Droid",
+   "desc": "App store for free and open-source apps. Many are made for phones, so not all of them work well on a TV.",
+   "pkg": "org.fdroid.fdroid",
+   "minSdk": 24,
+   "color": "#1565C0",
+   "icon": "apps",
+   "url": "https://f-droid.org/F-Droid.apk",
+   "cert": "43238d512c1e5eb2d6569f4a3afbf5523418b82e0a3ed1552770abb9a9c9ccab"
+  }
+ ]
 }
