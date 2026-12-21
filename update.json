@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v3.5",
+  "tag": "v3.6",
   "tv": {
-    "versionCode": 21,
-    "versionName": "3.5",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.5/PrismPlayer-3.5.apk",
-    "sha256": "4795490af95a957d180fd5b2a788605b2fef88006d5f0498980b79261f936336",
-    "size": 50475154,
-    "notes": "Prism 3.5: the TV remote's Power button on Android 4.4 TVs now switches the TV fully off, with its red standby light on, instead of the TV's own quick standby that woke to a black screen. Press Power again and the TV starts like after unplugging it, always with the picture, in about half a minute. Prism also turns Wi-Fi back on after the start if the Power button had turned it off. Android 9 TVs: small fixes only."
+    "versionCode": 23,
+    "versionName": "3.6",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.6/PrismPlayer-3.6.apk",
+    "sha256": "1d0007114419dfdb8efe697edcad684b0ab58a8ace5982fe515c665b0bcaface",
+    "size": 50477730,
+    "notes": "Prism 3.6: updates never get in the way. Prism no longer puts Android's install screen up by itself while you watch a TV channel, a movie or an app. A new version downloads quietly, Prism Home asks once (\"Update now\" or \"Later\"), and after \"Later\" Prism installs it by itself while the TV sits idle on the screen saver, then goes straight back to it. Android 4.4 TVs also get the Power fix from 3.5: the TV remote's Power button switches the TV fully off with its red standby light, and Power starts it again like after unplugging it, always with the picture, with Wi-Fi turned back on."
   },
   "tv4": {
-    "versionCode": 21,
-    "versionName": "3.5-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.5/PrismPlayer-3.5-Android4.4.apk",
-    "sha256": "b08481e9a00c3c87bcc73d1f441920906551ab87db27f15cbfd0c6d4f497d858",
-    "size": 23839298,
-    "notes": "Prism 3.5: the TV remote's Power button on Android 4.4 TVs now switches the TV fully off, with its red standby light on, instead of the TV's own quick standby that woke to a black screen. Press Power again and the TV starts like after unplugging it, always with the picture, in about half a minute. Prism also turns Wi-Fi back on after the start if the Power button had turned it off. Android 9 TVs: small fixes only."
+    "versionCode": 23,
+    "versionName": "3.6-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.6/PrismPlayer-3.6-Android4.4.apk",
+    "sha256": "3847dc5558b9c7b7b986a159e96aa0e930ef949012951df035e781451ad45dc3",
+    "size": 23843279,
+    "notes": "Prism 3.6: updates never get in the way. Prism no longer puts Android's install screen up by itself while you watch a TV channel, a movie or an app. A new version downloads quietly, Prism Home asks once (\"Update now\" or \"Later\"), and after \"Later\" Prism installs it by itself while the TV sits idle on the screen saver, then goes straight back to it. Android 4.4 TVs also get the Power fix from 3.5: the TV remote's Power button switches the TV fully off with its red standby light, and Power starts it again like after unplugging it, always with the picture, with Wi-Fi turned back on."
   },
   "phone": {
     "versionCode": 6,
     "versionName": "3.0",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.5/PrismRemote-3.0.apk",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.6/PrismRemote-3.0.apk",
     "sha256": "c186d0ffc133b714d5fad60e7e72df6cbff429b7650b725ae0d42799768bc16e",
     "size": 1380608,
-    "notes": "Prism 3.5: the TV remote's Power button on Android 4.4 TVs now switches the TV fully off, with its red standby light on, instead of the TV's own quick standby that woke to a black screen. Press Power again and the TV starts like after unplugging it, always with the picture, in about half a minute. Prism also turns Wi-Fi back on after the start if the Power button had turned it off. Android 9 TVs: small fixes only."
+    "notes": "Prism 3.6: updates never get in the way. Prism no longer puts Android's install screen up by itself while you watch a TV channel, a movie or an app. A new version downloads quietly, Prism Home asks once (\"Update now\" or \"Later\"), and after \"Later\" Prism installs it by itself while the TV sits idle on the screen saver, then goes straight back to it. Android 4.4 TVs also get the Power fix from 3.5: the TV remote's Power button switches the TV fully off with its red standby light, and Power starts it again like after unplugging it, always with the picture, with Wi-Fi turned back on."
   }
 }
