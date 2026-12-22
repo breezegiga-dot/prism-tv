@@ -1,28 +1,28 @@
 {
   "catalogUrl": "https://raw.githubusercontent.com/breezegiga-dot/prism-tv/main/catalog.json",
-  "tag": "v3.6.2",
+  "tag": "v3.7",
   "tv": {
-    "versionCode": 25,
-    "versionName": "3.6.2",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.6.2/PrismPlayer-3.6.2.apk",
-    "sha256": "44d07fc4879404d323c1970c8e7ccf3c9c8bda452e3bdeff7d5610686b5ad7c4",
-    "size": 50478022,
-    "notes": "Prism 3.6.2: updates never get in the way. Prism no longer puts Android's install screen up by itself while you watch a TV channel, a movie or an app. A new version downloads quietly, Prism Home asks once (\"Update now\" or \"Later\"), and after \"Later\" Prism installs it by itself while the TV sits idle on the screen saver, then goes straight back to it. 3.6.2 makes sure nothing is left on screen after a quiet update and that the phone remote's keys work right away. Android 4.4 TVs also get the Power fix from 3.5: the TV remote's Power button switches the TV fully off with its red standby light, and Power starts it again like after unplugging it, always with the picture, with Wi-Fi turned back on."
+    "versionCode": 26,
+    "versionName": "3.7",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.7/PrismPlayer-3.7.apk",
+    "sha256": "23fddc3e4df3dd618e04aaf3a84b715772c1befc04aa7563d9bbdeafe7936f70",
+    "size": 52987002,
+    "notes": "Prism 3.7: Internet TV. More than 550 free channels over the internet instead of the cable, most of them in Full HD: Pakistan, news, sports, movies, dramas and shows, kids, Islamic, Hindi and Punjabi, music, documentaries, food and Arabic. Up and down change the channel, OK shows the list, the number buttons jump to a channel, and MENU keeps favourites, turns on subtitles (more than 200 channels have them), sets the picture and adds your own channel list. Broadcasters without a free live stream, like Hum TV and Geo Entertainment, play their newest full episodes one after another. The phone remote has a TV page with every channel, its typing box stays open and types straight into the TV, also on web pages and in password boxes, and its mouse moves smoothly, also while a keyboard is on the TV screen. \"Sharper cable channels\" on Prism Home's TV page shows what helps against a snowy cable picture."
   },
   "tv4": {
-    "versionCode": 25,
-    "versionName": "3.6.2-android4",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.6.2/PrismPlayer-3.6.2-Android4.4.apk",
-    "sha256": "6f9ac7370954bd957975ca4a48bfb4774fa9101d416cd7fcf201d1f5cd7460fa",
-    "size": 23843408,
-    "notes": "Prism 3.6.2: updates never get in the way. Prism no longer puts Android's install screen up by itself while you watch a TV channel, a movie or an app. A new version downloads quietly, Prism Home asks once (\"Update now\" or \"Later\"), and after \"Later\" Prism installs it by itself while the TV sits idle on the screen saver, then goes straight back to it. 3.6.2 makes sure nothing is left on screen after a quiet update and that the phone remote's keys work right away. Android 4.4 TVs also get the Power fix from 3.5: the TV remote's Power button switches the TV fully off with its red standby light, and Power starts it again like after unplugging it, always with the picture, with Wi-Fi turned back on."
+    "versionCode": 26,
+    "versionName": "3.7-android4",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.7/PrismPlayer-3.7-Android4.4.apk",
+    "sha256": "9366446fe216a09256351d3b891c1d5a4ac45bdf3996be58b5e387d2f00a8dc6",
+    "size": 26862611,
+    "notes": "Prism 3.7: Internet TV. More than 550 free channels over the internet instead of the cable, most of them in Full HD: Pakistan, news, sports, movies, dramas and shows, kids, Islamic, Hindi and Punjabi, music, documentaries, food and Arabic. Up and down change the channel, OK shows the list, the number buttons jump to a channel, and MENU keeps favourites, turns on subtitles (more than 200 channels have them), sets the picture and adds your own channel list. Broadcasters without a free live stream, like Hum TV and Geo Entertainment, play their newest full episodes one after another. The phone remote has a TV page with every channel, its typing box stays open and types straight into the TV, also on web pages and in password boxes, and its mouse moves smoothly, also while a keyboard is on the TV screen. \"Sharper cable channels\" on Prism Home's TV page shows what helps against a snowy cable picture."
   },
   "phone": {
-    "versionCode": 6,
-    "versionName": "3.0",
-    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.6.2/PrismRemote-3.0.apk",
-    "sha256": "c186d0ffc133b714d5fad60e7e72df6cbff429b7650b725ae0d42799768bc16e",
-    "size": 1380608,
-    "notes": "Prism 3.6.2: updates never get in the way. Prism no longer puts Android's install screen up by itself while you watch a TV channel, a movie or an app. A new version downloads quietly, Prism Home asks once (\"Update now\" or \"Later\"), and after \"Later\" Prism installs it by itself while the TV sits idle on the screen saver, then goes straight back to it. 3.6.2 makes sure nothing is left on screen after a quiet update and that the phone remote's keys work right away. Android 4.4 TVs also get the Power fix from 3.5: the TV remote's Power button switches the TV fully off with its red standby light, and Power starts it again like after unplugging it, always with the picture, with Wi-Fi turned back on."
+    "versionCode": 7,
+    "versionName": "3.1",
+    "url": "https://github.com/breezegiga-dot/prism-tv/releases/download/v3.7/PrismRemote-3.1.apk",
+    "sha256": "585f33deba603ed6563894668d3557c2eba9c32d980e12434eb5809cc4972242",
+    "size": 1413376,
+    "notes": "Prism 3.7: Internet TV. More than 550 free channels over the internet instead of the cable, most of them in Full HD: Pakistan, news, sports, movies, dramas and shows, kids, Islamic, Hindi and Punjabi, music, documentaries, food and Arabic. Up and down change the channel, OK shows the list, the number buttons jump to a channel, and MENU keeps favourites, turns on subtitles (more than 200 channels have them), sets the picture and adds your own channel list. Broadcasters without a free live stream, like Hum TV and Geo Entertainment, play their newest full episodes one after another. The phone remote has a TV page with every channel, its typing box stays open and types straight into the TV, also on web pages and in password boxes, and its mouse moves smoothly, also while a keyboard is on the TV screen. \"Sharper cable channels\" on Prism Home's TV page shows what helps against a snowy cable picture."
   }
 }
