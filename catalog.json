@@ -138,7 +138,7 @@
   {
    "id": "firefox-old",
    "name": "Firefox (last for old Android)",
-   "desc": "A web browser that still opens modern sites on Android 4.x; Mozilla no longer updates it. Use Phone Connect's touchpad to move the pointer.",
+   "desc": "A web browser that still opens modern sites on Android 4.x; Mozilla no longer updates it. Use the phone remote's touchpad to move the pointer.",
    "pkg": "org.mozilla.firefox",
    "minSdk": 16,
    "maxSdk": 20,
